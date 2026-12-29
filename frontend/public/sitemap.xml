@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://toursandtravelsinmadurai.in/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://toursandtravelsinmadurai.in/images/hero/hero_meenakshi_temple.jpg</image:loc>
+      <image:title>Tours and Travels in Madurai - Meenakshi Amman Temple Cab Service</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://toursandtravelsinmadurai.in/images/hero/hero_thirumalai_mahal.jpg</image:loc>
+      <image:title>Thirumalai Nayakkar Mahal Madurai Sightseeing Cab</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://toursandtravelsinmadurai.in/images/hero/hero_alagar_kovil.jpg</image:loc>
+      <image:title>Alagar Kovil Madurai Temple Tour Taxi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://toursandtravelsinmadurai.in/book</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://toursandtravelsinmadurai.in/routes</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://toursandtravelsinmadurai.in/images/destinations/rameswaram.webp</image:loc>
+      <image:title>Madurai to Rameswaram Taxi Service</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://toursandtravelsinmadurai.in/images/destinations/kanyakumari.webp</image:loc>
+      <image:title>Madurai to Kanyakumari Outstation Cab</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://toursandtravelsinmadurai.in/images/destinations/kodaikanal.webp</image:loc>
+      <image:title>Madurai to Kodaikanal Hill Station Taxi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://toursandtravelsinmadurai.in/vehicles</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://toursandtravelsinmadurai.in/images/cars/crysta.webp</image:loc>
+      <image:title>Toyota Innova Crysta AC Hire in Madurai</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://toursandtravelsinmadurai.in/images/cars/tempo.webp</image:loc>
+      <image:title>14 and 18 Seater Tempo Traveller on Rent in Madurai</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://toursandtravelsinmadurai.in/packages</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://toursandtravelsinmadurai.in/contact</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://toursandtravelsinmadurai.in/about</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://toursandtravelsinmadurai.in/privacy-policy</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://toursandtravelsinmadurai.in/terms-and-conditions</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+</urlset>
